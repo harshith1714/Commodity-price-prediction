@@ -1,0 +1,563 @@
+STATE,District Name,Market Name,Commodity,Modal_Price,Price_Date
+Andhra Pradesh,kurnool,Pattikonda,Tomato,2500,6/6/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,4000,6/6/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,4200,6/6/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2500,6/6/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2000,6/6/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2400,6/6/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,3000,6/6/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,6/6/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,3300,6/6/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2400,6/6/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2200,6/6/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,3500,6/6/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3375,6/6/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,3600,6/6/2023
+Andhra Pradesh,warangal,Warangal,Tomato,2100,6/6/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2200,6/6/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1900,6/6/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2350,6/7/2023
+Andhra Pradesh,warangal,Warangal,Tomato,2100,6/7/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,4000,6/7/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,3500,6/7/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,6/7/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3250,6/7/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,2500,6/7/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2000,6/7/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2000,6/7/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,1700,6/7/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1800,6/7/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,3300,6/7/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,3400,6/7/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2500,6/7/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2000,6/7/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2100,6/7/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2500,6/8/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,6/8/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,3200,6/8/2023
+Andhra Pradesh,warangal,Warangal,Tomato,2500,6/8/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,3200,6/8/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,4200,6/8/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2000,6/8/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,3200,6/8/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,1700,6/8/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,3800,6/8/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1950,6/8/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,2250,6/8/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2200,6/8/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2400,6/8/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,2700,6/8/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2200,6/8/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,4000,6/9/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3250,6/9/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,3500,6/9/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,3200,6/9/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2200,6/9/2023
+Andhra Pradesh,warangal,Warangal,Tomato,2300,6/9/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,4000,6/9/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2200,6/9/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2500,6/9/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2500,6/9/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,1800,6/9/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1550,6/9/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,6/9/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,4500,6/9/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,6000,6/9/2023
+Andhra Pradesh,warangal,Warangal,Tomato,2100,6/10/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2550,6/10/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,3800,6/10/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,2000,6/10/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1200,6/10/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,3500,6/10/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2600,6/10/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,3500,6/10/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2000,6/10/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2400,6/10/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3250,6/10/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,5500,6/10/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2500,6/10/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2000,6/11/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2400,6/11/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,3100,6/11/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,3500,6/11/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2200,6/11/2023
+Andhra Pradesh,warangal,Warangal,Tomato,2100,6/11/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,2000,6/11/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,6000,6/11/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2200,6/11/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1650,6/11/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,4000,6/11/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2200,6/11/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2300,6/12/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2400,6/12/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,3500,6/12/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,2000,6/12/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,4400,6/12/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3250,6/12/2023
+Andhra Pradesh,warangal,Warangal,Tomato,3100,6/12/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,6000,6/12/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,3500,6/12/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,6/12/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1400,6/12/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2000,6/12/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2000,6/12/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,4100,6/12/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2550,6/12/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,4000,6/13/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,3900,6/13/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1400,6/13/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2000,6/13/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/13/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,5200,6/13/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,3000,6/13/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2400,6/13/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,4000,6/13/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3500,6/13/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2500,6/13/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2600,6/13/2023
+Andhra Pradesh,warangal,Warangal,Tomato,2900,6/13/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2850,6/13/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,4200,6/14/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,2150,6/14/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3750,6/14/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2000,6/14/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,3200,6/14/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,4000,6/14/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2000,6/14/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,3150,6/14/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,3200,6/14/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,4100,6/14/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2600,6/14/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,2200,6/14/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,4300,6/14/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/14/2023
+Andhra Pradesh,warangal,Warangal,Tomato,2900,6/14/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,3050,6/15/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,4000,6/15/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,2925,6/15/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2500,6/15/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/15/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,5200,6/15/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,4800,6/15/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,2800,6/15/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,3000,6/15/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2000,6/15/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,4500,6/15/2023
+Andhra Pradesh,warangal,Warangal,Tomato,3250,6/15/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,6/15/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,3000,6/15/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,4000,6/15/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,3200,6/15/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,4100,6/15/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,5000,6/16/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,6/16/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,2600,6/16/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,4125,6/16/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2800,6/16/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2900,6/16/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,2800,6/16/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,4000,6/16/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2800,6/16/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2500,6/16/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2000,6/16/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2500,6/16/2023
+Andhra Pradesh,warangal,Warangal,Tomato,3250,6/16/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,4600,6/17/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2800,6/17/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,3200,6/17/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,3200,6/17/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2500,6/17/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,3900,6/17/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3875,6/17/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2800,6/17/2023
+Andhra Pradesh,warangal,Warangal,Tomato,3100,6/17/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/17/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,6/17/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,3600,6/17/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2600,6/17/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1450,6/17/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2200,6/17/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1300,6/18/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3750,6/18/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,4800,6/18/2023
+Andhra Pradesh,warangal,Warangal,Tomato,2900,6/18/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2500,6/18/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,3600,6/18/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2500,6/18/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/18/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,2400,6/19/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,5000,6/19/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/19/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,3200,6/19/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2800,6/19/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2000,6/19/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2600,6/19/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,3800,6/19/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1500,6/19/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2900,6/19/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,3000,6/19/2023
+Andhra Pradesh,warangal,Warangal,Tomato,3100,6/20/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1700,6/20/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,4600,6/20/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,4000,6/20/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2900,6/20/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2200,6/20/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2800,6/20/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2600,6/20/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,4125,6/20/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,6/20/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,4000,6/20/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/20/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,4700,6/20/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2000,6/20/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2600,6/20/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1150,6/21/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,3750,6/21/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,4200,6/21/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,1000,6/21/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,4800,6/21/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,4000,6/21/2023
+Andhra Pradesh,warangal,Warangal,Tomato,3100,6/21/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2900,6/21/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,2300,6/21/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2800,6/21/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/21/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,6000,6/21/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,2400,6/21/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2000,6/21/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/22/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2000,6/22/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,3200,6/22/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,4750,6/22/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,2750,6/22/2023
+Andhra Pradesh,warangal,Warangal,Tomato,3100,6/22/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,4000,6/22/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,3200,6/22/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,2000,6/22/2023
+Andhra Pradesh,medak,Vantamamidi,Tomato,2000,6/22/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,6000,6/22/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2000,6/22/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2500,6/22/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,3200,6/22/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,3000,6/23/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,4200,6/23/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,5000,6/23/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,3300,6/23/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/23/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,1800,6/23/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,6000,6/23/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2800,6/23/2023
+Andhra Pradesh,warangal,Warangal,Tomato,3800,6/23/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,3000,6/23/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,4750,6/23/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,3100,6/23/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,3200,6/23/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,3000,6/23/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,4500,6/23/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,4800,6/24/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,7000,6/24/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2500,6/24/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,3000,6/24/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,6000,6/24/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,2750,6/24/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,3200,6/24/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/24/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,2000,6/24/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,3400,6/24/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,9500,6/24/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,4500,6/24/2023
+Andhra Pradesh,warangal,Warangal,Tomato,3900,6/24/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,4000,6/24/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,3500,6/24/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,1800,6/24/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,6500,6/25/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,5600,6/25/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,3300,6/25/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,6300,6/25/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,3550,6/25/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/25/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,4600,6/25/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,6/25/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,2500,6/25/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,6800,6/25/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,3200,6/25/2023
+Andhra Pradesh,warangal,Warangal,Tomato,4250,6/25/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,4750,6/25/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,5000,6/25/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,3950,6/26/2023
+Andhra Pradesh,warangal,Warangal,Tomato,5250,6/26/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,6900,6/26/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,5600,6/26/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,6000,6/26/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,5750,6/26/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,4500,6/26/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,5600,6/26/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,7000,6/26/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,5800,6/26/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,3300,6/26/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,5000,6/26/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,7600,6/26/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,5800,6/27/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,5600,6/27/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,7000,6/27/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,1000,6/27/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,6200,6/27/2023
+Andhra Pradesh,hyderabad,L B Nagar,Tomato,5400,6/27/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,8000,6/27/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,5500,6/27/2023
+Andhra Pradesh,nalgonda,Miryalguda(Rythu Bazar),Tomato,7500,6/27/2023
+Andhra Pradesh,kurnool,Pattikonda,Tomato,5500,6/27/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,7000,6/27/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,6900,6/27/2023
+Andhra Pradesh,warangal,Warangal,Tomato,6750,6/27/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,5150,6/27/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,6000,6/27/2023
+Andhra Pradesh,warangal,Warangal,Tomato,6250,6/28/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,5000,6/28/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,5500,6/28/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,4700,6/28/2023
+Andhra Pradesh,karimnagar,Karimnagar,Tomato,9000,6/28/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,6000,6/28/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,7000,6/28/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,6000,6/28/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,5600,6/28/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,5000,6/28/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,8400,6/29/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,5500,6/29/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,6400,6/29/2023
+Andhra Pradesh,warangal,Warangal,Tomato,5750,6/29/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,5600,6/29/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,7000,6/29/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9200,6/29/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,4250,6/29/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,5100,6/29/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,6000,6/29/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,6000,6/29/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9000,6/30/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,7000,6/30/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,6400,6/30/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,8000,6/30/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10000,6/30/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,7100,6/30/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,6000,6/30/2023
+Andhra Pradesh,warangal,Warangal,Tomato,6750,6/30/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,5150,6/30/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,5000,6/30/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,9600,6/30/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,6000,6/30/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9500,7/2/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,8000,7/2/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,10000,7/3/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10000,7/3/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,10000,7/3/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,1000,7/3/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,7600,7/3/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10000,7/4/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9500,7/4/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/4/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/5/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/5/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10000,7/5/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,8000,7/5/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/6/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,8000,7/7/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9400,7/7/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,6000,7/7/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10000,7/7/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/7/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9600,7/8/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,7200,7/8/2023
+Andhra Pradesh,nalgonda,Venkateswarnagar,Tomato,6000,7/8/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,7200,7/9/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9600,7/9/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/10/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/10/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,8000,7/10/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9900,7/11/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,8000,7/11/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10100,7/11/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10200,7/12/2023
+Andhra Pradesh,medak,Sangareddy,Tomato,4000,7/12/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9400,7/12/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/12/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/12/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,11000,7/13/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/13/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,10000,7/13/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/14/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9200,7/14/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,1200,7/15/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9500,7/15/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/15/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9200,7/15/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10250,7/15/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,1800,7/16/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9500,7/16/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,1300,7/17/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/17/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9600,7/17/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,13000,7/18/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9600,7/18/2023
+Andhra Pradesh,mahbubnagar,Shadnagar,Tomato,600,7/18/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/18/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9600,7/19/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,13000,7/19/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/19/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,6300,7/20/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9700,7/20/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9000,7/20/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/20/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,5000,7/20/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9000,7/21/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/21/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/21/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,11000,7/21/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9000,7/22/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,13000,7/22/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,11000,7/22/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10100,7/22/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/22/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,9200,7/22/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,8000,7/23/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,9200,7/23/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,13000,7/24/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9900,7/24/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9600,7/24/2023
+Andhra Pradesh,mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,10000,7/24/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/25/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,9600,7/25/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,11000,7/25/2023
+Andhra Pradesh,medak,Gajwel,Tomato,9000,7/25/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10300,7/25/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,10400,7/26/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9900,7/26/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,11000,7/26/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,7/27/2023
+Andhra Pradesh,medak,Gajwel,Tomato,9500,7/27/2023
+Andhra Pradesh,adilabad,Mancharial,Tomato,9800,7/27/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,10400,7/27/2023
+Andhra Pradesh,hyderabad,Mahboob Manison,Tomato,10400,7/28/2023
+Andhra Pradesh,karimnagar,Karimnagar(Rythu Bazar),Tomato,11000,7/28/2023
+Andhra Pradesh,medak,Gajwel,Tomato,8000,7/28/2023
+Andhra Pradesh,medak,Gajwel,Tomato,150,7/31/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,8/3/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,8/4/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10400,8/5/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10200,8/6/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,6300,8/6/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10200,8/8/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,8/8/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10000,8/9/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10000,8/10/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,8/11/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,10000,8/11/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,3000,8/13/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,5600,8/14/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,8/14/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,7000,8/14/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,8/15/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,7000,8/15/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,8/16/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,7000,8/16/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,6000,8/17/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,6000,8/18/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2400,8/20/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,2000,8/21/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5200,8/21/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,5000,8/22/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,1750,8/23/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,2000,8/23/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1800,8/23/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,4000,8/23/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,3000,8/24/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,3000,8/25/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,1600,8/26/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1200,8/26/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,3000,8/26/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,2600,8/29/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2500,8/30/2023
+Andhra Pradesh,medak,Gajwel,Tomato,5000,8/31/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1000,9/1/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/1/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,9/2/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,2000,9/3/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1100,9/3/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/4/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,800,9/6/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,800,9/6/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/6/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,800,9/7/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,800,9/7/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,3000,9/8/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,700,9/8/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,700,9/9/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/10/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,800,9/10/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/11/2023
+Andhra Pradesh,medak,Gajwel,Tomato,3500,9/11/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,850,9/12/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/12/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,600,9/13/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/13/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,1400,9/14/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/14/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,600,9/15/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/15/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/16/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,1500,9/19/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,1500,9/20/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,600,9/20/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,750,9/20/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/21/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,800,9/21/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,9/22/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,600,9/23/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2500,9/23/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,700,9/25/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,1500,9/25/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,1400,9/25/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,700,9/26/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,700,9/27/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,9/29/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,1400,9/30/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,600,10/1/2023
+Andhra Pradesh,mahbubnagar,Kalwakurthy,Tomato,475,10/2/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,600,10/2/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,600,10/2/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,600,10/4/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,1500,10/4/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,10/7/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,1000,10/7/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,600,10/8/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,1000,10/9/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,1000,10/10/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,800,10/10/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,800,10/11/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,1500,10/13/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,800,10/15/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,10/16/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,10/17/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2000,10/18/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,10/19/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,800,10/19/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2500,10/19/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,1800,10/20/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2500,10/21/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1200,10/23/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2500,10/26/2023
+Andhra Pradesh,hyderabad,Erragadda(Rythu Bazar),Tomato,1700,10/26/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1200,10/28/2023
+Andhra Pradesh,warangal,Hanmarkonda(Rythu Bazar),Tomato,2500,10/28/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2500,10/28/2023
+Andhra Pradesh,adilabad,Jainath,Tomato,587,10/29/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,2500,10/29/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1400,10/30/2023
+Andhra Pradesh,medak,Gajwel,Tomato,4500,10/30/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,3500,10/31/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1600,10/31/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,3500,11/1/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1600,11/3/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,3500,11/4/2023
+Andhra Pradesh,hyderabad,Bowenpally,Tomato,1600,11/4/2023
+Andhra Pradesh,hyderabad,Gudimalkapur,Tomato,1600,11/6/2023
+Andhra Pradesh,adilabad,Adilabad(Rythu Bazar),Tomato,3500,11/6/2023
